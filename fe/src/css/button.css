@@ -1,0 +1,78 @@
+.custom-btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 13.5px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: #3699ff;
+  color: white;
+  box-shadow: 0 4px 10px rgba(54, 153, 255, 0.2);
+}
+
+.btn-primary:hover {
+  background: #187de4;
+  transform: translateY(-1px);
+}
+
+.btn-success {
+  background: #1bc5bd;
+  color: white;
+}
+
+.btn-danger {
+  background: #f64e60;
+  color: white;
+}
+
+.btn-warning {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.btn-success:hover, .btn-danger:hover, .btn-warning:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+.btn-compact {
+  padding: 7px 11px;
+  border-radius: 999px;
+  font-size: 12px;
+  gap: 4px;
+  box-shadow: none;
+}
+
+.btn-soft-blue {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.btn-soft-blue:hover {
+  background: #bfdbfe;
+}
+
+.btn-soft-green {
+  background: #ccfbf1;
+  color: #0f766e;
+}
+
+.btn-soft-green:hover {
+  background: #99f6e4;
+}
+
+.btn-soft-red {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.btn-soft-red:hover {
+  background: #fecaca;
+}
